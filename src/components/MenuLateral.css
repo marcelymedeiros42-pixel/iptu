@@ -1,0 +1,39 @@
+
+.menu-lateral {
+    background: linear-gradient(180deg, #092b24, #061b18);
+    width: 220px;
+    min-height: 100vh;
+    padding: 20px;
+    color: #d8f3e5;
+    border-right: 1px solid rgba(100, 220, 160, 0.2);
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.menu-lateral li {
+    margin-bottom: 12px;
+}
+
+.menu-lateral button {
+    width: 100%;
+    padding: 12px;
+    background-color: #123d32;
+    color: #d8f3e5;
+    border: 1px solid transparent;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu-lateral button:hover {
+    background-color: #1b634b;
+    border-color: #62d69b;
+    color: white;
+    box-shadow: 0 0 12px rgba(70, 220, 140, 0.2);
+}

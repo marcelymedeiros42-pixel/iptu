@@ -1,0 +1,31 @@
+.informacoes-recentes {
+  background-color: transparent;
+  color: #333333;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.informacoes-recentes h2 {
+  color: #1A7A1A;
+  margin-bottom: 15px;
+}
+
+.informacoes-recentes h3 {
+  color: #267326;
+  margin-top: 20px;
+}
+
+.informacoes-recentes ul {
+  padding-left: 20px;
+}
+
+.informacoes-recentes li {
+  padding: 8px;
+border-bottom: 1px solid #145214;
+}
+
+.informacoes-recentes ul {
+  border-top: 1px solid #145214;
+}

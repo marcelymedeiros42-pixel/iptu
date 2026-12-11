@@ -1,0 +1,96 @@
+
+.pagina-contribuintes {
+  flex: 1;
+  padding: 30px;
+  background-color: #071d19;
+  min-height: 100vh;
+  color: #d8f3e5;
+}
+
+.pagina-contribuintes h1 {
+  color: #8de5b2;
+  margin-bottom: 10px;
+}
+
+.pagina-contribuintes p {
+  color: #b8d5c8;
+}
+
+.pagina-contribuintes button {
+  padding: 12px;
+  background-color: #176344;
+  color: #eafff1;
+  border: 1px solid #62d69b;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.pagina-contribuintes button:hover {
+  background-color: #218257;
+  box-shadow: 0 0 12px rgba(98, 214, 155, 0.25);
+}
+
+.formulario-contribuinte {
+  margin-top: 25px;
+  margin-bottom: 35px;
+}
+
+.formulario-contribuinte h2,
+.pagina-contribuintes > h2 {
+  color: #8de5b2;
+  margin-bottom: 15px;
+}
+
+.formulario-contribuinte form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+}
+
+.formulario-contribuinte input {
+  padding: 12px;
+  background-color: #102e27;
+  color: #e0f5e9;
+  border: 1px solid #28634c;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.formulario-contribuinte input::placeholder {
+  color: #91ad9e;
+}
+
+.formulario-contribuinte input:focus {
+  outline: none;
+  border-color: #62d69b;
+  box-shadow: 0 0 8px rgba(98, 214, 155, 0.2);
+}
+
+.lista-contribuintes {
+  margin-top: 25px;
+}
+
+.item-contribuinte {
+  background-color: #102e27;
+  color: #d8f3e5;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-left: 5px solid #36a875;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+.item-contribuinte h3 {
+  color: #8de5b2;
+  margin-bottom: 8px;
+}
+
+.botoes-acoes {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
